@@ -1,0 +1,5 @@
+# Preserve the byte layout of the standalone file and its build inputs.
+* text=auto eol=lf
+src/** -text
+*.html -text
+*.png binary

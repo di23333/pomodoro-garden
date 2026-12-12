@@ -1,0 +1,55 @@
+
+:root{--bg:#f9f9f6;--muted:#6c776f;--line:#e6e9e3;--accent:#e95743;--soft:#ffede8}
+.scene{background:#edf3eb;box-shadow:none;transition:background .55s}
+.scene[data-mode="break"]{background:#e5f3ee}
+.scene[data-mode="long"]{background:#eaf1f7}
+.scene:after{border-color:rgba(77,102,70,.055)}
+.mast{background:#fff}
+.tabset{background:#ffffffc9}
+.bigtime{font-weight:600;color:#25392e;line-height:1.14}
+#roundtext{font-size:15px;color:#546c5c}
+#play{box-shadow:0 4px 12px #74432814}
+#play:hover{box-shadow:0 5px 15px #74432824}
+.playback .ico{color:#526557;box-shadow:0 2px 8px #365b3610}
+.plantpick{background:#ffffffb0;color:#386046;gap:11px;padding:6px 12px 6px 15px}
+.plantpick .gdots i:not(.full){background:#cddcca}
+.plantpick .gdots i.full{background:#58895b}
+.plantpick svg{margin-left:2px}
+.potzone{height:34.2%;bottom:26.6%}
+.clockarea{top:15.45%}
+.potzone:before,.art:before,.gardenEmpty .spr:before{content:"";position:absolute;height:5.4%;border-radius:50%;background:#53724324;bottom:1.4%;left:24%;width:52%;pointer-events:none}
+.potzone:before{height:5%;bottom:2.3%}
+.spr{display:block;position:relative;width:100%;height:100%;background-image:url('data:image/png;base64,SPRITES');background-size:3300% 1600%;background-repeat:no-repeat;image-rendering:pixelated;transform-origin:center 95%}
+.art{position:relative}
+.art .spr{filter:drop-shadow(0 3px 0 #71551c0b)}
+.gardenEmpty .spr{width:150px;height:150px}
+#plantHit{position:relative}
+.isRunning #plantCanvas .spr{clip-path:inset(71.8% 0 0 0)}
+.isRunning #plantCanvas .canopy{clip-path:inset(0 0 28% 0);position:absolute;inset:0;transform-origin:50% 72%;animation:breeze 5s steps(9,end) infinite}
+#plantCanvas{position:relative}
+#plantCanvas .canopy{display:none}
+.isRunning #plantCanvas .canopy{display:block}
+@media(min-width:756px) and (max-width:910px){.clockarea{top:16%}}
+@media(max-width:755px){body.immersive .potzone{height:min(59vw,33%)}}
+@keyframes breeze{0%,100%{transform:skewX(-1.15deg)}50%{transform:skewX(1.15deg)}}
+#taskHint{color:#536f52}
+#taskList .empty svg{max-width:115px}
+#taskList .empty strong{font-weight:550}
+#taskList .empty span{color:#717972}
+#nav button{color:#5c675f}
+#taskForm{background:#fafbf9}
+#inputTask::placeholder{color:#7d857f}
+#play:after{background:#fff9;height:4px}
+#toast{bottom:15px}
+@media(max-width:755px){
+  #roundtext{font-size:13px}
+  .plantpick{font-size:12px;padding:4px 11px}
+  .clockarea{top:16%}
+  .potzone{bottom:26.7%;height:33%}
+  .scene{box-shadow:none}
+  #taskList .empty svg{max-width:87px}
+}
+@media(max-width:370px){.potzone{bottom:27%}}
+
+
+@media(min-width:756px){body.immersive .potzone{height:33%}body.immersive .bigtime{font-size:clamp(76px,13vh,120px)}}

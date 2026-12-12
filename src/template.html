@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#faf8f3"><title>番茄小园</title>
+<!--CREDITS-->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='18' r='13' fill='%23EE5945'/%3E%3Cpath fill='%23588454' d='M16 6Q6 1 6 7L12 8L8 13L16 10L24 13L20 8L27 6Q23 2 18 5L20 0L16 1Z'/%3E%3C/svg%3E">
+<style>/*CSS*/</style></head><body>
+<header class="mast"><div class="wrap topline">
+<button class="brand" data-page="focus" aria-label="番茄小园，返回专注页"><svg viewBox="0 0 52 52" width="42" height="42" aria-hidden="true"><path d="M27 11C8 5 1 22 6 35c6 16 35 16 41 0 5-15-3-28-20-24" fill="#ee5e48"/><path d="M7 32Q13 44 27 42Q41 42 48 28C47 54 9 52 7 32" fill="#dc4835"/><path fill="#508559" d="M25 10Q20 2 9 7l9 5q-5 2-5 8l12-5q3 5 9 6l-2-7q5 3 11-1l-11-4q4-1 4-6-8-1-11 7"/><path stroke="#fff4d7" stroke-width="3.4" stroke-linecap="round" d="M11 24l2-3"/><g fill="#543731"><ellipse cx="18.5" cy="29" rx="1.8" ry="2.5"/><ellipse cx="34" cy="29" rx="1.8" ry="2.5"/></g><path d="M23 32q3 4 6 0" fill="none" stroke="#543731" stroke-width="2" stroke-linecap="round"/></svg>番茄小园</button>
+<nav id="nav" aria-label="功能切换"></nav>
+<div class="tools"><button class="ico" id="audioSwitch" title="提示音"></button><button class="ico" id="prefs" title="计时设置" aria-label="计时设置"></button></div>
+</div></header>
+<main class="wrap">
+<section class="page" id="focusPage" aria-label="番茄钟">
+<div class="scene" id="scene" data-mode="focus">
+
+<div class="tabset" aria-label="阶段切换"><button data-mode="focus">专注</button><button data-mode="break">短休息</button><button data-mode="long">长休息</button></div>
+<button id="expand" class="ico" title="沉浸模式"></button>
+<div class="clockarea"><div class="bigtime" id="time" role="timer" aria-label="剩余时间">25:00</div><div id="roundtext"></div></div>
+<div class="potzone"><button id="plantHit" type="button" aria-label="打开花园，选择植物"><span id="plantCanvas"></span></button><div id="burst"></div></div>
+<button class="plantpick" data-page="garden" title="切换植物，查看成长进度"></button>
+<div class="playback"><button class="ico" id="restart" title="重置" aria-label="重置计时"></button><button class="primary" id="play"></button><button class="ico" id="skip" title="跳过本轮" aria-label="跳过本轮"></button></div>
+</div>
+<div class="side">
+<div class="card todo">
+<div class="task-head"><h2>今日任务 <span id="taskCount"></span></h2><span id="dateLabel"></span></div>
+<form id="taskForm" autocomplete="off"><input id="inputTask" maxlength="80" aria-label="添加任务" placeholder="接下来想做什么？"><button type="submit" id="addTask" aria-label="添加任务" title="添加任务"></button></form>
+<div id="taskList"></div>
+<div id="taskHint"></div>
+</div>
+<div class="card summary" id="summary"></div>
+</div>
+</section>
+<section class="page" id="habitsPage" hidden></section>
+<section class="page" id="statsPage" hidden></section>
+<section class="page" id="gardenPage" hidden></section>
+</main>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>/*JS*/</script></body></html>
